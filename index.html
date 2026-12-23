@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eaf6fc">
+  <meta name="description" content="Банкетный зал «Чороон XXI век»: банкетное меню, аренда, услуги и правила посещения.">
+  <title>Чороон XXI век — банкетное меню и услуги</title>
+  <style>
+    :root{--ink:#263f4b;--muted:#637d88;--blue:#dff1fa;--blue2:#b9d9e9;--teal:#168b98;--red:#a64c52;--gold:#77764d;--paper:#fff;--line:#dceaf0;--shadow:0 18px 55px rgba(43,91,111,.10)}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;color:var(--ink);font:16px/1.65 Georgia,"Times New Roman",serif;background:linear-gradient(180deg,#f2faff 0,#e8f5fc 48%,#f8fcff 100%)}
+    a{color:inherit} .wrap{width:min(1100px,calc(100% - 36px));margin:auto}
+    header{position:relative;overflow:hidden;padding:58px 0 66px;text-align:center;background:radial-gradient(circle at 85% 18%,rgba(255,255,255,.95),transparent 19%),linear-gradient(145deg,#f8fcff,#d8eef9 65%,#c9e2f1)}
+    header:before,header:after{content:"❄";position:absolute;color:rgba(22,139,152,.16);font-size:150px;line-height:1;pointer-events:none}header:before{right:7%;top:-28px}header:after{left:4%;bottom:-65px;font-size:120px}
+    .brand{position:relative;z-index:1;display:inline-flex;align-items:center;gap:12px;margin-bottom:18px;color:var(--teal);font:800 clamp(25px,4vw,42px)/1 Arial,sans-serif;letter-spacing:.04em}.brand-mark{display:grid;place-items:center;width:54px;height:58px;border:2px solid currentColor;font-size:28px;transform:rotate(-4deg)}
+    header p{position:relative;z-index:1;margin:0;color:var(--muted);letter-spacing:.2em;text-transform:uppercase;font-size:13px}h1{position:relative;z-index:1;margin:12px 0 8px;font-size:clamp(32px,6vw,58px);font-weight:400;letter-spacing:.07em;color:var(--gold)}.lead{font-size:17px!important;letter-spacing:.04em!important;text-transform:none!important}
+    nav{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}nav .wrap{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;padding:12px 0}nav a{text-decoration:none;font:600 12px/1.4 Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}nav a:hover{color:var(--teal)}
+    main{padding:42px 0 70px}.section{margin:0 auto 28px;padding:clamp(22px,4vw,38px);background:rgba(255,255,255,.88);border:1px solid rgba(195,222,235,.8);border-radius:20px;box-shadow:var(--shadow)}.eyebrow{text-align:center;color:var(--teal);font:700 11px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase}.section h2{text-align:center;margin:5px 0 25px;color:var(--gold);font-size:clamp(24px,3vw,32px);font-weight:400;letter-spacing:.08em;text-transform:uppercase}.section h3{margin:0 0 14px;color:var(--red);font-size:18px;font-weight:400;letter-spacing:.12em;text-transform:uppercase}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.menu-group{padding:20px;border-radius:14px;background:linear-gradient(145deg,#f7fcff,#edf7fc);border:1px solid #e2eff5}.menu-group.wide{grid-column:1/-1}.dish{padding:10px 0;border-bottom:1px solid var(--line)}.dish:last-child{border:0;padding-bottom:0}.dish strong{display:block;font-size:17px;font-weight:400}.dish span{display:block;color:var(--muted);font-size:14px}.price-panel{margin-top:22px;padding:25px;text-align:center;border-radius:16px;background:linear-gradient(120deg,#e9f7fc,#d8edf7)}.price{font-size:clamp(30px,5vw,44px);color:var(--red);letter-spacing:.04em}.price-panel p{margin:2px 0;color:var(--muted)}
+    .service-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;counter-reset:service}.service{padding:18px;border:1px solid var(--line);border-radius:13px;background:#fbfdff}.service b{display:block;color:var(--teal);font-size:17px;font-weight:400}.service p{margin:5px 0 0;color:var(--muted);font-size:14px}.note{text-align:center;margin:22px 0 0;color:var(--muted);font-style:italic}.commercial{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.offer{padding:22px;border-radius:14px;background:#f4fafe;border:1px solid var(--line)}.offer .amount{display:block;margin:8px 0;color:var(--red);font-size:25px}.rules{max-width:820px;margin:auto}.rules li{padding:0 0 13px 6px}.warning{padding:16px 20px;margin:18px 0;background:#fff6f4;border-left:3px solid var(--red);color:#85484c}.pdf-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:18px 0 22px}.btn{display:inline-block;padding:11px 19px;border-radius:999px;text-decoration:none;background:var(--teal);color:#fff;font:600 13px Arial,sans-serif;letter-spacing:.04em}.btn.secondary{background:#eaf5fa;color:var(--ink);border:1px solid var(--line)}.pdf-frame{width:100%;height:min(78vh,900px);min-height:520px;border:1px solid var(--line);border-radius:12px;background:#eef6fa}footer{text-align:center;padding:28px 16px 42px;color:var(--muted);font-size:14px}footer strong{display:block;color:var(--teal);font-size:17px;font-weight:400;letter-spacing:.08em}
+    @media(max-width:700px){.grid,.service-list,.commercial{grid-template-columns:1fr}.menu-group.wide{grid-column:auto}nav .wrap{gap:12px}.pdf-frame{min-height:440px;height:68vh}.section{border-radius:15px}}
+  </style>
+</head>
+<body>
+  <header id="top">
+    <div class="wrap">
+      <div class="brand"><span class="brand-mark">Ч</span><span>ЧОРООН<br><small style="font-size:.52em;letter-spacing:.2em">XXI ВЕК</small></span></div>
+      <p>Банкетный зал</p>
+      <h1>Ваш особенный праздник</h1>
+      <p class="lead">Банкетное меню · Аренда · Услуги</p>
+    </div>
+  </header>
+  <nav aria-label="Основная навигация"><div class="wrap">
+    <a href="#menu">Меню</a><a href="#services">Аренда и услуги</a><a href="#business">Коммерческое использование</a><a href="#rules">Важное</a><a href="#document">PDF-документ</a>
+  </div></nav>
+  <main class="wrap">
+    <section class="section" id="menu">
+      <div class="eyebrow">Вкус праздника</div><h2>Банкетное меню</h2>
+      <div class="grid">
+        <div class="menu-group"><h3>Закуски (нарезки)</h3>
+          <div class="dish"><strong>Мясная тарелка</strong><span>Язык говяжий, свинина, говядина · 300 г — 1 стол</span></div>
+          <div class="dish"><strong>Рыбная тарелка</strong><span>Красная рыба с/с, чир с/с · 300 г — 1 стол</span></div>
+          <div class="dish"><strong>Овощная тарелка</strong><span>Огурцы, помидоры · 300 г — 1 стол</span></div>
+        </div>
+        <div class="menu-group"><h3>Салаты</h3>
+          <div class="dish"><strong>Салат мясной</strong><span>Говядина, яйцо, картофель, горох, маринованные огурцы, майонез · 360 г — 1 стол</span></div>
+          <div class="dish"><strong>Северный</strong><span>Язык говяжий, свежие огурцы, приправы · 360 г — 1 стол</span></div>
+          <div class="dish"><strong>Салат Цезарь</strong><span>Листья салата, помидор, куриное филе, сыр пармезан, соус, сухари · 360 г — 1 стол</span></div>
+        </div>
+        <div class="menu-group"><h3>Горячие блюда</h3>
+          <div class="dish"><strong>Рыба в фольге</strong><span>Порционно · 280 г</span></div>
+          <div class="dish"><strong>Говядина с картофелем</strong><span>1200 г — 1 стол</span></div>
+        </div>
+        <div class="menu-group"><h3>Напитки</h3>
+          <div class="dish"><strong>Морс брусничный</strong><span>1 кулер — на вечер</span></div>
+          <div class="dish"><strong>Быырпах</strong><span>1000 мл — 1 стол</span></div>
+          <div class="dish"><strong>Чай чёрный с молоком</strong><span>Порционно, без ограничений</span></div>
+        </div>
+        <div class="menu-group wide"><h3>Включённые услуги</h3>
+          <div class="dish"><strong>Обслуживание</strong><span>2 официанта и 1 администратор</span></div>
+          <div class="dish"><strong>Дополнительно предоставляется</strong><span>Аппаратура, камелек с дровами на 1 розжиг</span></div>
+        </div>
+      </div>
+      <div class="price-panel"><div class="price">3 800 ₽ <small style="font-size:.48em">с человека</small></div><p>Банкетное меню от 50 человек</p></div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="eyebrow">Пространство для события</div><h2>Аренда и услуги</h2>
+      <div class="service-list">
+        <div class="service"><b>Аренда зала</b><p>На 3 часа, от 20 человек — 1 000 ₽ с человека. Продление: 10 000 ₽ за 1 час.</p></div>
+        <div class="service"><b>Аренда аппаратуры — 5 000 ₽</b><p>Микшер, 2 колонки, 1 микрофон. Услуга диджея не включена в стоимость.</p></div>
+        <div class="service"><b>Проектор с экраном — 5 000 ₽</b><p>Аренда комплекта для вашего мероприятия.</p></div>
+        <div class="service"><b>Аренда посуды — 500 ₽/комплект</b><p>Приборы, тарелки 18 и 23 см, чайная пара, бокал, чороон 11 см.</p></div>
+        <div class="service"><b>Камелек с дровами — 2 000 ₽</b><p>На один розжиг.</p></div>
+      </div>
+      <p class="note">Все услуги предоставляются по предварительному согласованию.</p>
+    </section>
+
+    <section class="section" id="business">
+      <div class="eyebrow">Для деловых и творческих задач</div><h2>Коммерческое использование</h2>
+      <div class="commercial">
+        <div class="offer"><h3>Фотосессии и видеосъёмки</h3><span class="amount">15 000 ₽ / 2 часа</span><p>Размещение до 15 человек.</p></div>
+        <div class="offer"><h3>Конференции</h3><span class="amount">30 000 ₽ / 2 часа</span><p>Аренда аппаратуры включена в сумму. Размещение до 40 человек.</p></div>
+      </div>
+      <p class="note">Камелек с дровами на один розжиг — 2 000 ₽. Все услуги предоставляются по предварительному согласованию.</p>
+    </section>
+
+    <section class="section" id="rules">
+      <div class="eyebrow">Пожалуйста, ознакомьтесь</div><h2>Важное</h2>
+      <div class="rules">
+        <div class="warning">В случае отмены мероприятия менее чем за неделю до даты банкета удерживается 30% от общей стоимости банкета (меню) или суммы внесённого аванса.</div>
+        <p>Вы можете дополнительно пригласить артистов, фотографов, провести обряд Алгыс.</p>
+        <h3>Правила пребывания</h3>
+        <ol>
+          <li>В целях пожарной безопасности пиротехника, зажжение ритуальных трав, свечей и благовоний на всей территории банкетного зала <strong>строго запрещены</strong>.</li>
+          <li>Проведение гаданий, консультаций ясновидящих и других подобных практик допускается только при предварительном согласовании с администрацией.</li>
+          <li>В случае порчи имущества или вещей на всей территории банкетного зала возмещение ущерба осуществляется согласно утверждённому прейскуранту.</li>
+        </ol>
+        <p class="note">Мы ценим ваше понимание и сотрудничество в обеспечении безопасности и комфорта для всех гостей.</p>
+      </div>
+    </section>
+
+    <section class="section" id="document">
+      <div class="eyebrow">Оригинал предложения</div><h2>Документ PDF</h2>
+      <div class="pdf-actions"><a class="btn" href="menu-choroon-2026.pdf" download>Скачать PDF</a><a class="btn secondary" href="menu-choroon-2026.pdf" target="_blank" rel="noopener">Открыть отдельно</a></div>
+      <iframe class="pdf-frame" src="menu-choroon-2026.pdf" title="Оригинальный PDF-документ: банкетный зал Чороон XXI век"></iframe>
+    </section>
+  </main>
+  <footer><strong>ЧОРООН XXI ВЕК</strong>Банкетный зал · Меню и условия на 2026 год</footer>
+</body>
+</html>
